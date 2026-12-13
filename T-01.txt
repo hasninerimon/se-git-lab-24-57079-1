@@ -1,0 +1,17 @@
+Card Serial: T-01
+
+Card Title: Delete Fruit
+
+User Story:
+
+As an admin,
+I want to delete a fruit from the system,
+So that I can remove unnecessary or unwanted fruit records.
+
+Acceptance Criteria:
+
+1. The admin can select a fruit to delete.
+2. The system asks for confirmation before deletion.
+3. The selected fruit is deleted after confirmation.
+4. The system displays a success message.
+5. If the admin cancels, the fruit remains unchanged.
